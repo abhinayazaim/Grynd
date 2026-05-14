@@ -1,0 +1,14 @@
+# Ignore Node Modules
+node_modules/
+
+# Ignore Environment Files
+.env
+.env*
+
+# Ignore Supabase local data
+supabase/.temp/
+
+# Ignore IDE files
+.vscode/
+.idea/
+.DS_Store
